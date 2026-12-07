@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+<div id="home">
   <header>
     <h1 id="app-title">Forex Academy Afghanistan</h1>
     <p id="welcome">Learn Forex Trading Step by Step</p>
@@ -25,19 +27,22 @@
       <button onclick="openCourse('intermediate')">Intermediate</button>
       <button onclick="openCourse('advanced')">Advanced</button>
     </section>
+
     <section>
       <h2 id="risk-title">Risk Management</h2>
       <p id="risk-description">
         Learn to protect your capital before learning to make profits.
       </p>
     </section>
-  <div id="home">
-<main>
+  </main>
 
-  <footer>Forex Academy Afghanistan</footer></div>
+  <footer>Forex Academy Afghanistan</footer>
+</div>
 
 <div id="course" style="display:none;"></div>
-  <script src="app.js"></script>
+
+<script src="app.js"></script>
+
 <script>
 function openCourse(level) {
   document.getElementById("home").style.display = "none";
@@ -56,5 +61,7 @@ function goHome() {
   document.getElementById("course").style.display = "none";
   document.getElementById("home").style.display = "block";
 }
-</script></body>
+</script>
+
+</body>
 </html>

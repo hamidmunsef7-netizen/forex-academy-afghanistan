@@ -37,7 +37,21 @@
   <script src="app.js"></script>
 <script>
 function openCourse(level) {
-  alert("Welcome to the " + level.toUpperCase() + " Forex Course!");
+  document.getElementById("home").style.display = "none";
+
+  let course = document.getElementById("course");
+  course.style.display = "block";
+
+  course.innerHTML = `
+    <h2>${level.toUpperCase()} FOREX COURSE</h2>
+    <p>Welcome to your ${level} Forex learning journey!</p>
+    <button onclick="goHome()">Back to Academy</button>
+  `;
+}
+
+function goHome() {
+  document.getElementById("course").style.display = "none";
+  document.getElementById("home").style.display = "block";
 }
 </script></body>
 </html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0f2a48">
+  <title>Forex Academy Afghanistan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1 id="app-title">Forex Academy Afghanistan</h1>
+    <p id="welcome">Learn Forex Trading Step by Step</p>
+
+    <select id="language-selector" onchange="changeLanguage(this.value)">
+      <option value="en">English</option>
+      <option value="fa">دری</option>
+      <option value="ps">پښتو</option>
+    </select>
+  </header>
+
+  <main>
+    <div id="home">
+      <section>
+        <h2 id="courses-title">Trading Courses</h2>
+
+        <button onclick="openCourse('beginner')" id="beginner">
+          Beginner
+        </button>
+
+        <button onclick="openCourse('intermediate')" id="intermediate">
+          Intermediate
+        </button>
+
+        <button onclick="openCourse('advanced')" id="advanced">
+          Advanced
+        </button>
+
+        <button onclick="openCourse('riskManagement')" id="risk-management-lessons">
+          Risk Management Lessons
+        </button>
+
+        <button onclick="openStrategies()" id="strategies">
+          Popular Strategies
+        </button>
+      </section>
+
+      <section>
+        <h2 id="risk-title">Risk Management</h2>
+        <p id="risk-description">
+          Learn to protect your capital before learning to make profits.
+        </p>
+      </section>
+    </div>
+
+    <div id="course" style="display:none;"></div>
+    <div id="lesson" style="display:none;"></div>
+  </main>
+
+  <footer>
+    Forex Academy Afghanistan
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

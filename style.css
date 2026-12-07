@@ -8,6 +8,7 @@ body {
   font-family: Arial, sans-serif;
   background: #f3f6fa;
   color: #172b45;
+  line-height: 1.7;
 }
 
 header {
@@ -15,6 +16,10 @@ header {
   color: white;
   padding: 24px 16px;
   text-align: center;
+}
+
+header h1 {
+  margin-top: 0;
 }
 
 main {
@@ -25,8 +30,8 @@ main {
 
 section {
   background: white;
-  padding: 20px;
-  margin-bottom: 16px;
+  padding: 22px;
+  margin-bottom: 18px;
   border-radius: 12px;
   box-shadow: 0 2px 8px #00000010;
 }
@@ -35,13 +40,79 @@ h2 {
   color: #0f4778;
 }
 
-select {
+h3 {
+  color: #17649a;
+  margin-top: 22px;
+}
+
+select,
+button {
   padding: 12px;
   border-radius: 8px;
+  border: 1px solid #ccd5df;
   font-size: 16px;
+  margin: 5px;
+}
+
+button {
+  background: #0f4778;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #17649a;
+}
+
+.quiz-option {
+  display: block;
+  padding: 12px;
+  margin: 10px 0;
+  background: #f3f6fa;
+  border-radius: 8px;
+}
+
+.quiz-option input {
+  margin-right: 8px;
+}
+
+#quiz-result {
+  font-weight: bold;
+  color: #17649a;
 }
 
 footer {
   text-align: center;
   padding: 20px;
+  color: #667;
+}
+
+[dir="rtl"] {
+  text-align: right;
+}
+
+[dir="rtl"] .quiz-option input {
+  margin-right: 0;
+  margin-left: 8px;
+}
+
+@media (max-width: 600px) {
+  main {
+    margin: 10px auto;
+    padding: 10px;
+  }
+
+  section {
+    padding: 16px;
+  }
+
+  button {
+    width: 100%;
+    margin: 6px 0;
+  }
+
+  header h1 {
+    font-size: 24px;
+  }
 }
